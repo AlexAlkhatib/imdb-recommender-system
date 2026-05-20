@@ -19,12 +19,12 @@ Le système repose sur un **modèle de recommandation content-based**, utilisant
 
 L’ensemble du pipeline inclut :
 
-✔️ Prétraitement des données
-✔️ Encodage des variables catégorielles
-✔️ Vectorisation multi-label des genres
-✔️ Normalisation
-✔️ Construction d’un espace vectoriel de films
-✔️ Recommandation via **K-Nearest Neighbors**
+- ✔️ Prétraitement des données
+- ✔️ Encodage des variables catégorielles
+- ✔️ Vectorisation multi-label des genres
+- ✔️ Normalisation
+- ✔️ Construction d’un espace vectoriel de films
+- ✔️ Recommandation via **K-Nearest Neighbors**
 
 
 ## 📂 Dataset
