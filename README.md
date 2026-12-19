@@ -211,12 +211,33 @@ scipy (via scikit-learn).
 ## 📁 Structure du dépôt
 
 ```
-.
-├── imdb-recommender-system.ipynb   # livrable principal (exécuté)
-├── imdb_top_1000.csv               # dataset
-├── README.md
+imdb-recommender-system/
 ├── LICENSE.md
-└── figures/                        # 14 figures exportées, utilisées ici
+├── README.md
+├── data/
+│   └── imdb_top_1000.csv
+├── figures/
+│   ├── fig01_valeurs_manquantes.png
+│   ├── fig02_distribution_notes.png
+│   ├── fig03_temps.png
+│   ├── fig04_popularite.png
+│   ├── fig05_genres.png
+│   ├── fig06_genres_decennies.png
+│   ├── fig07_correlations.png
+│   ├── fig08_realisateurs.png
+│   ├── fig09_blocs.png
+│   ├── fig10_evaluation.png
+│   ├── fig11_jaccard_decennies.png
+│   ├── fig12_pca.png
+│   ├── fig13_tsne.png
+│   └── fig14_recommandations_inception.png
+├── imdb-recommender-system.ipynb
+├── imdb-recommender-system.pdf
+└── original/
+    ├── app.py
+    ├── imdb-recommender-system.ipynb
+    └── requirements.txt
+
 ```
 
 ---
